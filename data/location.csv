@@ -1,0 +1,9 @@
+location_id,location_name,connected_location,distance
+L1,Warehouse,L2,5
+L1,Warehouse,L3,8
+L2,Sohna,L3,2
+L2,Sohna,L4,6
+L3,Gurugram,L4,3
+L4,Faridabad,L5,4
+L3,Gurugram,L5,7
+L2,Sohna,L5,10

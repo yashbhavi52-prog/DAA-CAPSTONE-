@@ -1,0 +1,9 @@
+parcel_id,customer_name,weight,value,priority,deadline,destination
+P101,Madhav Kalra,4,50,1,2026-11-17,L2
+P102,Riya,3,40,2,2026-11-18,L3
+P103,Kabir,5,80,1,2026-11-17,L4
+P104,Ananya,2,30,3,2026-11-20,L5
+P105,Aarav,6,90,2,2026-11-19,L3
+P106,Diya,3,60,1,2026-11-18,L5
+P107,Ravi,4,45,3,2026-11-21,L2
+P108,Keshav,2,35,2,2026-11-19,L4
